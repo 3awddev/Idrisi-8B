@@ -1,0 +1,18 @@
+ERC report (2026-12-28T23:05:33, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[footprint_link_issues]: Assigned footprint (sot-23-6) doesn't match footprint filters (SOT?666*)
+    ; warning
+    @(4450 mils, 2450 mils): Symbol D1 [USBLC6-2SC6]
+[footprint_link_issues]: Assigned footprint (fuse_1206_3216metric) doesn't match footprint filters (*polyfuse* *PTC*)
+    ; warning
+    @(8550 mils, 2500 mils): Symbol F1 [Polyfuse]
+[footprint_link_issues]: Assigned footprint (er-oledm0.96-1w-spi-i2c) doesn't match footprint filters (Connector*:*_1x??_*)
+    ; warning
+    @(14250 mils, 7400 mils): Symbol DS1 [Conn_01x07]
+
+ ** ERC messages: 3  Errors 0  Warnings 3
+
+ ** Ignored checks:
+    - None

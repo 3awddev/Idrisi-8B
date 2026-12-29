@@ -1,0 +1,25 @@
+** Drc report for Idrisi8B.kicad_pcb **
+** Created on 2026-12-28T23:05:09 **
+** Report includes: Errors, Warnings **
+
+** Found 0 DRC violations **
+
+** Found 0 unconnected pads **
+
+** Found 3 Footprint errors **
+[footprint_filters_mismatch]: Package_TO_SOT_SMD:SOT-23-6 doesn't match symbol's footprint filters (SOT?666*)
+    Local override; warning
+    @(139.2000 mm, 94.5000 mm): Footprint D1
+[footprint_filters_mismatch]: Idrisi:ER-OLEDM0.96-1W-SPI-I2C doesn't match symbol's footprint filters (Connector*:*_1x??_*)
+    Local override; warning
+    @(117.3800 mm, 85.1000 mm): Footprint DS1
+[footprint_filters_mismatch]: Fuse:Fuse_1206_3216Metric doesn't match symbol's footprint filters (*polyfuse* *PTC*)
+    Local override; warning
+    @(139.6000 mm, 87.8000 mm): Footprint F1
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Tuning profile track geometries
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

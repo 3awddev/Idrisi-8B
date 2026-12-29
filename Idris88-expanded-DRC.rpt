@@ -1,0 +1,35 @@
+** Drc report for Idrisi8B.kicad_pcb **
+** Created on 2026-12-28T22:35:18 **
+** Report includes: Errors, Warnings **
+
+** Found 3 DRC violations **
+[track_not_centered_on_via]: Track endpoint not centered on via
+    Local override; warning
+    @(128.7300 mm, 100.0300 mm): Track [/OLED_DC] on F.Cu, length 3.3589 mm
+    @(128.7300 mm, 100.0300 mm): Via [/OLED_DC] on F.Cu - B.Cu
+[track_not_centered_on_via]: Track endpoint not centered on via
+    Local override; warning
+    @(130.0267 mm, 96.8633 mm): Track [/OLED_CS_N] on F.Cu, length 1.8762 mm
+    @(128.7000 mm, 98.1900 mm): Via [/OLED_CS_N] on F.Cu - B.Cu
+[track_not_centered_on_via]: Track endpoint not centered on via
+    Local override; warning
+    @(130.5630 mm, 95.1000 mm): Track [/CORE] on In1.Cu, length 0.5870 mm
+    @(130.5630 mm, 95.1000 mm): Via [/CORE] on F.Cu - B.Cu
+
+** Found 0 unconnected pads **
+
+** Found 3 Footprint errors **
+[footprint_filters_mismatch]: Package_TO_SOT_SMD:SOT-23-6 doesn't match symbol's footprint filters (SOT?666*)
+    Local override; warning
+    @(139.2000 mm, 94.5000 mm): Footprint D1
+[footprint_filters_mismatch]: Idrisi:ER-OLEDM0.96-1W-SPI-I2C doesn't match symbol's footprint filters (Connector*:*_1x??_*)
+    Local override; warning
+    @(117.3800 mm, 85.1000 mm): Footprint DS1
+[footprint_filters_mismatch]: Fuse:Fuse_1206_3216Metric doesn't match symbol's footprint filters (*polyfuse* *PTC*)
+    Local override; warning
+    @(139.6000 mm, 87.8000 mm): Footprint F1
+
+** Ignored checks **
+    - None
+
+** End of Report **
